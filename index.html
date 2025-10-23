@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea de Investigación CSS y Maquetado Web</title>
+    <style>
+        /* Estilos CSS para el documento */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        h1, h2, h3 {
+            color: #0056b3;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 5px;
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 15px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+        .code-example {
+            background-color: #e9ecef;
+            padding: 5px 10px;
+            border-left: 4px solid #0056b3;
+            font-family: 'Courier New', monospace;
+            white-space: pre;
+            overflow-x: auto;
+            margin-top: 5px;
+        }
+        .concepto {
+            font-weight: bold;
+            color: #28a745;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Tarea de Investigación: Fondos, Posicionamiento y Maquetado Web (CSS)</h1>
+
+    <div class="section">
+        <h2>1. Utilidad de las propiedades de Fondo</h2>
+        <p>Estas propiedades son esenciales para definir el aspecto del fondo de cualquier elemento HTML (como <code>div</code>, <code>body</code>, etc.).</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Propiedad</th>
+                    <th>Utilidad</th>
+                    <th>Ejemplo CSS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><code>background-color</code></td>
+                    <td>Establece el *color sólido* de fondo del elemento.</td>
+                    <td><div class="code-example">div { background-color: #f0f0f0; }</div></td>
+                </tr>
+                <tr>
+                    <td><code>background-repeat</code></td>
+                    <td>Controla si la imagen de fondo se *repite* (horizontal, vertical, ambas o ninguna).</td>
+                    <td><div class="code-example">body { background-repeat: no-repeat; }</div></td>
+                </tr>
+                <tr>
+                    <td><code>background-attachment</code></td>
+                    <td>Define si la imagen de fondo se desplaza con el contenido (<code>scroll</code>) o si *permanece fija* (<code>fixed</code>) en la ventana.</td>
+                    <td><div class="code-example">header { background-attachment: fixed; }</div></td>
+                </tr>
+                <tr>
+                    <td><code>background-position</code></td>
+                    <td>Establece la *posición inicial* de la imagen de fondo dentro del elemento.</td>
+                    <td><div class="code-example">section { background-position: center top; }</div></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>2. Utilidad del Posicionamiento CSS</h2>
+        <p>El posicionamiento (propiedad <code>position</code> y <code>float</code>) define cómo se coloca y comporta un elemento en el layout de la página.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Tipo</th>
+                    <th>Utilidad</th>
+                    <th>Ejemplo CSS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>*Absoluto* (<code>absolute</code>)</td>
+                    <td>Saca el elemento del flujo y lo posiciona respecto al *contenedor posicionado* más cercano (o al <code>body</code>). Útil para superponer elementos (ej. insignias).</td>
+                    <td><div class="code-example">.popup { position: absolute; top: 50px; right: 20px; }</div></td>
+                </tr>
+                <tr>
+                    <td>*Fijo* (<code>fixed</code>)</td>
+                    <td>Lo ancla a la *ventana del navegador*. Permanece visible incluso al hacer scroll. Útil para menús fijos o botones de 'Volver arriba'.</td>
+                    <td><div class="code-example">.menu { position: fixed; top: 0; left: 0; }</div></td>
+                </tr>
+                <tr>
+                    <td>*Relativo* (<code>relative</code>)</td>
+                    <td>Mueve el elemento desde su *posición original* en el flujo. El espacio original se mantiene. Útil para pequeños ajustes o como contenedor para elementos absolutos.</td>
+                    <td><div class="code-example">p { position: relative; top: -10px; }</div></td>
+                </tr>
+                <tr>
+                    <td>*Flotante* (<code>float</code>)</td>
+                    <td>Permite que un elemento flote a la izquierda o derecha, permitiendo que otros elementos, como el texto, se *envuelvan* a su alrededor.</td>
+                    <td><div class="code-example">img { float: left; margin-right: 15px; }</div></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>3. Definición de Maquetado</h2>
+        <p>El <span class="concepto">Maquetado Web</span> es el proceso de *planificación, estructuración y organización* de todos los elementos (textos, imágenes, menús) de una página. Consiste en transformar un diseño visual en código *HTML* y *CSS* para que el navegador pueda mostrar la estructura correctamente. Su objetivo es asegurar una página web funcional, atractiva y con buena *usabilidad*.</p>
+    </div>
+
+    <div class="section">
+        <h2>4. Tipo de organización para Maquetado</h2>
+        <p>Los principales modelos de organización de un layout web son:</p>
+        <ul>
+            <li><strong>Maquetación Responsive (Recomendada):</strong> El diseño se *adapta fluidamente* a cualquier dispositivo y tamaño de pantalla utilizando unidades relativas (porcentajes) y <span class="concepto">CSS Grid o Flexbox</span>.</li>
+            <li><strong>Maquetación Fija:</strong> El ancho de la página tiene un *valor fijo* (en píxeles). No se adapta bien a móviles.</li>
+            <li><strong>Maquetación Fluida/Líquida:</strong> El ancho se define en *porcentajes* para ocupar siempre el espacio disponible, pero puede ser difícil de controlar en pantallas extremas.</li>
+            <li><strong>Maquetación Adaptativa:</strong> Utiliza varios diseños *fijos* y cambia completamente el layout solo en <span class="concepto">puntos de ruptura</span> específicos (como al pasar de tablet a móvil).</li>
+        </ul>
+    </div>
+
+    <h7>Juan Almarza</h7>
+
+</body>
+</html>
